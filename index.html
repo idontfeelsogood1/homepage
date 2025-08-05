@@ -10,14 +10,16 @@
     <header>
         <nav>
             <h2 id="logo">My Homepage</h1>
-            <span>About</span>
-            <span>Projects</span>
-            <span>Contact</span>
+            <div id="nav-links">
+                <span><a href="#about">About</a></span>
+                <span><a href="#project">Projects</a></span>
+                <span><a href="#get-in-touch">Contact</a></span>
+            </div>
         </nav>
         <hgroup>
             <h1 id="greeting">Hello, I'm Duong</h1>
             <span>Web Developer</span>
-            <button>View My Work</button>
+            <a href="#project"><button id="view-my-work-btn">View My Work</button></a>
         </hgroup>
     </header>
     <section id="about">
@@ -30,7 +32,7 @@
             Thanks for stopping by — and if you want to collaborate, feel free to check out my projects below or get in touch!
         </article>
     </section>
-    <main>
+    <main id="project">
         <h3>Featured Projects</h3>
         <div>
             <div class="img-wrapper">
